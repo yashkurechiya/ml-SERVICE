@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+opencv-python
+numpy
+ultralytics
+transformers
+torch
+torchvision
+accelerate
+sentencepiece
+ollama
